@@ -2,6 +2,7 @@ const grid = document.querySelector(".container")
 const gridBtn = document.querySelector(".grid-btn")
 const rgbBtn = document.querySelector(".rgb-btn")
 const blackBtn = document.querySelector(".black-btn")
+let currentMode = "black"
 
 function getGrid(nr) {
     grid.innerHTML = ""
@@ -13,18 +14,34 @@ function getGrid(nr) {
         squareDiv.classList.add("square-div")
         squareDiv.style.width = `${squareSize}px`
         squareDiv.style.height = `${squareSize}px`
-        squareDiv.addEventListener("mouseenter", getColor)
+
+        squareDiv.addEventListener("mouseenter", applyColor)
+        
         grid.append(squareDiv)
         }
     }
 
+function applyColor(e){
+    if (currentMode == "black"){
+        e.target.style.backgroundColor = "black"
+    } else {
+        const r = Math.floor(Math.random() * 256) + 1
+        const g = Math.floor(Math.random() * 256) + 1
+        const b = Math.floor(Math.random() * 256) + 1
 
-
-function getColor(e) {
-    e.target.style.backgroundColor = "black"
+        e.target.style.backgroundColor = `rgb(${r},${g},${b})`
+    }
 }
 
 gridBtn.addEventListener("click", newGrid)
+
+rgbBtn.addEventListener("click", function(){
+    currentMode = "rgb"
+})
+
+blackBtn.addEventListener("click", function(){
+    currentMode = "black"
+})
 
 function newGrid() {
     const userInput = prompt("Enter the number of squares per side (1-100): ")
