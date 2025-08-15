@@ -25,7 +25,11 @@ body {
 
 .bottom {
     display: flex;
+    flex-direction: column;
     justify-content: center;
+    align-items: center;
+    gap: 16px;
+    
 }
 
 h1 {
@@ -44,4 +48,18 @@ h1 {
     width: 32px;
     background-color: white;
     border: 1px solid black;
+}
+
+.grid-btn {
+    background-color:rgb(201, 255, 201);
+    border: 1px solid green;
+    padding: 8px 16px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-radius: 8px;
+}
+
+.grid-btn:hover {
+    background-color: rgb(179, 224, 179);;
 }
