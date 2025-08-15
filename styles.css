@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.main {
+    border: 1px solid black;
+    width: 640px;
+    height: 640px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    background-color: palegreen;
+}
+
+.top {
+    display: flex;
+    justify-content: center;
+}
+
+.bottom {
+    display: flex;
+    justify-content: center;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+.container {
+    border: 2px solid rgb(36, 70, 36);
+    width: 512px;
+    height: 512px;
+}
