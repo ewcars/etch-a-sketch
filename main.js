@@ -25,11 +25,17 @@ function applyColor(e){
     if (currentMode == "black"){
         e.target.style.backgroundColor = "black"
     } else {
-        const r = Math.floor(Math.random() * 256) + 1
-        const g = Math.floor(Math.random() * 256) + 1
-        const b = Math.floor(Math.random() * 256) + 1
+        if (e.target.classList.contains("colored")){
+            return
+        } else {
+            const r = Math.floor(Math.random() * 256) + 1
+            const g = Math.floor(Math.random() * 256) + 1
+            const b = Math.floor(Math.random() * 256) + 1
 
-        e.target.style.backgroundColor = `rgb(${r},${g},${b})`
+            e.target.style.backgroundColor = `rgb(${r},${g},${b})`
+            e.target.classList.add("colored")
+        }
+
     }
 }
 
