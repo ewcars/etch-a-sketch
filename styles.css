@@ -47,7 +47,7 @@ h1 {
     height: 32px;
     width: 32px;
     background-color: white;
-    border: 1px solid black;
+    border: 1px solid rgb(172, 172, 172);
 }
 
 .grid-btn {
@@ -61,5 +61,5 @@ h1 {
 }
 
 .grid-btn:hover {
-    background-color: rgb(179, 224, 179);;
+    background-color: rgb(201, 255, 201);;
 }
