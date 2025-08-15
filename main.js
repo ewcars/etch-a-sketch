@@ -1,5 +1,7 @@
 const grid = document.querySelector(".container")
 const gridBtn = document.querySelector(".grid-btn")
+const rgbBtn = document.querySelector(".rgb-btn")
+const blackBtn = document.querySelector(".black-btn")
 
 function getGrid(nr) {
     grid.innerHTML = ""

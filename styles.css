@@ -50,7 +50,13 @@ h1 {
     border: 1px solid rgb(172, 172, 172);
 }
 
-.grid-btn {
+.buttons {
+    display: flex;
+    gap: 28px;
+    justify-content: center;
+}
+
+button {
     background-color:rgb(201, 255, 201);
     border: 1px solid green;
     padding: 8px 16px;
