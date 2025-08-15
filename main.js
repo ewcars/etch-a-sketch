@@ -25,9 +25,11 @@ function getColor(e) {
 gridBtn.addEventListener("click", newGrid)
 
 function newGrid() {
-    const userInput = prompt("Enter the number of squares per side: ")
+    const userInput = prompt("Enter the number of squares per side (1-100): ")
     if (userInput > 0 && userInput < 101) {
         getGrid(userInput)
+    } else {
+        alert("Enter a number between 1 and 100!!!")
     }
 }
 
